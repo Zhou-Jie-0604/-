@@ -1,0 +1,22 @@
+{
+  "total_tasks": 108,
+  "completed_tasks": 108,
+  "on_time_tasks": 75,
+  "weekly_completion_rate": 1.0,
+  "weekly_on_time_rate": 0.6944444444444444,
+  "daily_on_time_rates": {
+    "周一": 0.8333333333333334,
+    "周二": 0.6111111111111112,
+    "周三": 0.5882352941176471,
+    "周四": 0.75,
+    "周五": 0.6111111111111112,
+    "周六": 0.5454545454545454,
+    "周日": 1.0
+  },
+  "avg_timeout_minutes": 2.2222222222222223,
+  "total_distance_km": 8079.956,
+  "total_empty_distance_km": 4039.47,
+  "weekly_empty_rate": 0.499937128370501,
+  "avg_energy_used": 15.681231481481483,
+  "total_vrptw_cost": 53019.78
+}

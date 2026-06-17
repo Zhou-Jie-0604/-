@@ -1,0 +1,29 @@
+{
+  "model_type": "unknown",
+  "timestamp": "2026-06-16T05:02:59.970414",
+  "metrics": {
+    "total_tasks": 114,
+    "completed_tasks": 114,
+    "on_time_tasks": 76,
+    "weekly_completion_rate": 1.0,
+    "weekly_on_time_rate": 0.6666666666666666,
+    "daily_on_time_rates": {
+      "周一": 0.7777777777777778,
+      "周二": 0.6111111111111112,
+      "周三": 0.7777777777777778,
+      "周四": 0.6111111111111112,
+      "周五": 0.5555555555555556,
+      "周六": 0.6666666666666666,
+      "周日": 0.6666666666666666
+    },
+    "avg_timeout_minutes": 4.5701754385964914,
+    "total_distance_km": 8735.005,
+    "total_empty_distance_km": 4376.044,
+    "weekly_empty_rate": 0.5009778471792518,
+    "avg_energy_used": 15.477640350877195,
+    "total_vrptw_cost": 62175.025
+  },
+  "training": {
+    "method": "priority_dispatch"
+  }
+}

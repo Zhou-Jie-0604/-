@@ -1,0 +1,5588 @@
+[
+  {
+    "task_id": 1,
+    "day": 0,
+    "day_name": "周一",
+    "accept_time": "00:23",
+    "start_time": "00:23",
+    "end_time": "02:03",
+    "window_start": "00:34",
+    "window_end": "02:09",
+    "task_type": "normal",
+    "task_type_code": 0,
+    "priority": 2,
+    "destination": 3,
+    "weight_kg": 90.0,
+    "truck_id": 0,
+    "truck_type": "general",
+    "route": [
+      0,
+      3,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": true,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 71.634,
+    "empty_distance_km": 35.473,
+    "loaded_distance_km": 36.161,
+    "energy_used": 12.894,
+    "vrptw_cost": 558.17,
+    "reward": 12.713,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        29.954074522168074,
+        78.00428922236227
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 9,
+    "day": 0,
+    "day_name": "周一",
+    "accept_time": "01:14",
+    "start_time": "01:14",
+    "end_time": "02:37",
+    "window_start": "01:43",
+    "window_end": "02:46",
+    "task_type": "normal",
+    "task_type_code": 0,
+    "priority": 2,
+    "destination": 2,
+    "weight_kg": 23.19,
+    "truck_id": 1,
+    "truck_type": "general",
+    "route": [
+      0,
+      2,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": true,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 56.778,
+    "empty_distance_km": 28.521,
+    "loaded_distance_km": 28.257,
+    "energy_used": 10.22,
+    "vrptw_cost": 483.89,
+    "reward": 17.381,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        71.56325346614544,
+        34.75400593464707
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 2,
+    "day": 0,
+    "day_name": "周一",
+    "accept_time": "02:11",
+    "start_time": "02:11",
+    "end_time": "04:38",
+    "window_start": "02:48",
+    "window_end": "04:38",
+    "task_type": "normal",
+    "task_type_code": 0,
+    "priority": 2,
+    "destination": 12,
+    "weight_kg": 19.4,
+    "truck_id": 2,
+    "truck_type": "cold_chain",
+    "route": [
+      0,
+      12,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": true,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 103.464,
+    "empty_distance_km": 50.016,
+    "loaded_distance_km": 53.448,
+    "energy_used": 20.693,
+    "vrptw_cost": 717.32,
+    "reward": 2.543,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        88.30876945465918,
+        19.39127533465753
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 4,
+    "day": 0,
+    "day_name": "周一",
+    "accept_time": "05:22",
+    "start_time": "05:22",
+    "end_time": "07:36",
+    "window_start": "05:33",
+    "window_end": "07:45",
+    "task_type": "normal",
+    "task_type_code": 0,
+    "priority": 2,
+    "destination": 8,
+    "weight_kg": 17.85,
+    "truck_id": 3,
+    "truck_type": "dangerous",
+    "route": [
+      0,
+      8,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": true,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 89.077,
+    "empty_distance_km": 43.241,
+    "loaded_distance_km": 45.836,
+    "energy_used": 18.706,
+    "vrptw_cost": 645.385,
+    "reward": 6.99,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        28.90313373687884,
+        12.254427808370778
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 14,
+    "day": 0,
+    "day_name": "周一",
+    "accept_time": "07:24",
+    "start_time": "07:24",
+    "end_time": "09:46",
+    "window_start": "07:49",
+    "window_end": "09:26",
+    "task_type": "normal",
+    "task_type_code": 0,
+    "priority": 2,
+    "destination": 3,
+    "weight_kg": 78.01,
+    "truck_id": 4,
+    "truck_type": "large_general",
+    "route": [
+      0,
+      3,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 22,
+    "on_time": false,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 71.634,
+    "empty_distance_km": 35.473,
+    "loaded_distance_km": 36.161,
+    "energy_used": 17.192,
+    "vrptw_cost": 558.17,
+    "reward": 12.069,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        29.954074522168074,
+        78.00428922236227
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 12,
+    "day": 0,
+    "day_name": "周一",
+    "accept_time": "10:56",
+    "start_time": "10:56",
+    "end_time": "13:15",
+    "window_start": "11:30",
+    "window_end": "14:09",
+    "task_type": "normal",
+    "task_type_code": 0,
+    "priority": 2,
+    "destination": 1,
+    "weight_kg": 69.8,
+    "truck_id": 2,
+    "truck_type": "cold_chain",
+    "route": [
+      0,
+      1,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": true,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 96.348,
+    "empty_distance_km": 46.576,
+    "loaded_distance_km": 49.772,
+    "energy_used": 19.27,
+    "vrptw_cost": 481.74,
+    "reward": 8.844,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        94.7201636072601,
+        59.229263041005495
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 11,
+    "day": 0,
+    "day_name": "周一",
+    "accept_time": "11:49",
+    "start_time": "11:49",
+    "end_time": "14:22",
+    "window_start": "12:26",
+    "window_end": "14:41",
+    "task_type": "emergency",
+    "task_type_code": 3,
+    "priority": 5,
+    "destination": 12,
+    "weight_kg": 34.08,
+    "truck_id": 3,
+    "truck_type": "dangerous",
+    "route": [
+      0,
+      12,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": true,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 103.464,
+    "empty_distance_km": 50.016,
+    "loaded_distance_km": 53.448,
+    "energy_used": 21.727,
+    "vrptw_cost": 517.32,
+    "reward": 21.388,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        88.30876945465918,
+        19.39127533465753
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 13,
+    "day": 0,
+    "day_name": "周一",
+    "accept_time": "12:06",
+    "start_time": "12:06",
+    "end_time": "13:49",
+    "window_start": "12:55",
+    "window_end": "14:00",
+    "task_type": "normal",
+    "task_type_code": 0,
+    "priority": 2,
+    "destination": 11,
+    "weight_kg": 32.4,
+    "truck_id": 0,
+    "truck_type": "general",
+    "route": [
+      0,
+      11,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": true,
+    "timeout_minutes": 0,
+    "wait_minutes": 2,
+    "distance_km": 73.694,
+    "empty_distance_km": 38.093,
+    "loaded_distance_km": 35.601,
+    "energy_used": 13.265,
+    "vrptw_cost": 388.47,
+    "reward": 15.004,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        50.632578447256336,
+        14.404697841797695
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 15,
+    "day": 0,
+    "day_name": "周一",
+    "accept_time": "12:44",
+    "start_time": "12:44",
+    "end_time": "13:58",
+    "window_start": "13:17",
+    "window_end": "16:05",
+    "task_type": "emergency",
+    "task_type_code": 3,
+    "priority": 5,
+    "destination": 9,
+    "weight_kg": 30.49,
+    "truck_id": 4,
+    "truck_type": "large_general",
+    "route": [
+      0,
+      9,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": true,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 39.565,
+    "empty_distance_km": 19.971,
+    "loaded_distance_km": 19.594,
+    "energy_used": 9.496,
+    "vrptw_cost": 197.825,
+    "reward": 41.631,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        33.10031271205308,
+        41.67118160752343
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 0,
+    "day": 0,
+    "day_name": "周一",
+    "accept_time": "13:08",
+    "start_time": "13:08",
+    "end_time": "15:03",
+    "window_start": "13:27",
+    "window_end": "15:58",
+    "task_type": "normal",
+    "task_type_code": 0,
+    "priority": 2,
+    "destination": 6,
+    "weight_kg": 59.63,
+    "truck_id": 1,
+    "truck_type": "general",
+    "route": [
+      0,
+      6,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": true,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 84.48,
+    "empty_distance_km": 42.24,
+    "loaded_distance_km": 42.24,
+    "energy_used": 15.206,
+    "vrptw_cost": 422.4,
+    "reward": 12.375,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        24.309470530119597,
+        78.54009005153289
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 10,
+    "day": 0,
+    "day_name": "周一",
+    "accept_time": "13:14",
+    "start_time": "13:49",
+    "end_time": "15:12",
+    "window_start": "13:53",
+    "window_end": "16:37",
+    "task_type": "emergency",
+    "task_type_code": 3,
+    "priority": 5,
+    "destination": 10,
+    "weight_kg": 93.96,
+    "truck_id": 0,
+    "truck_type": "general",
+    "route": [
+      0,
+      10,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": true,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 56.911,
+    "empty_distance_km": 28.315,
+    "loaded_distance_km": 28.596,
+    "energy_used": 10.244,
+    "vrptw_cost": 284.555,
+    "reward": 36.446,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        25.82965399019472,
+        64.20388402541238
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 8,
+    "day": 0,
+    "day_name": "周一",
+    "accept_time": "15:32",
+    "start_time": "15:32",
+    "end_time": "17:46",
+    "window_start": "16:14",
+    "window_end": "18:04",
+    "task_type": "normal",
+    "task_type_code": 0,
+    "priority": 2,
+    "destination": 8,
+    "weight_kg": 82.65,
+    "truck_id": 3,
+    "truck_type": "dangerous",
+    "route": [
+      0,
+      8,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": true,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 89.077,
+    "empty_distance_km": 43.241,
+    "loaded_distance_km": 45.836,
+    "energy_used": 18.706,
+    "vrptw_cost": 445.385,
+    "reward": 10.99,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        28.90313373687884,
+        12.254427808370778
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 3,
+    "day": 0,
+    "day_name": "周一",
+    "accept_time": "17:30",
+    "start_time": "17:30",
+    "end_time": "18:48",
+    "window_start": "17:57",
+    "window_end": "20:18",
+    "task_type": "normal",
+    "task_type_code": 0,
+    "priority": 2,
+    "destination": 9,
+    "weight_kg": 72.1,
+    "truck_id": 2,
+    "truck_type": "cold_chain",
+    "route": [
+      0,
+      9,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 11,
+    "on_time": true,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 39.565,
+    "empty_distance_km": 19.971,
+    "loaded_distance_km": 19.594,
+    "energy_used": 7.913,
+    "vrptw_cost": 197.825,
+    "reward": 26.868,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        33.10031271205308,
+        41.67118160752343
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 6,
+    "day": 0,
+    "day_name": "周一",
+    "accept_time": "18:18",
+    "start_time": "18:18",
+    "end_time": "21:37",
+    "window_start": "19:06",
+    "window_end": "20:40",
+    "task_type": "emergency",
+    "task_type_code": 3,
+    "priority": 5,
+    "destination": 12,
+    "weight_kg": 32.26,
+    "truck_id": 4,
+    "truck_type": "large_general",
+    "route": [
+      0,
+      12,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 33,
+    "on_time": false,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 103.464,
+    "empty_distance_km": 50.016,
+    "loaded_distance_km": 53.448,
+    "energy_used": 24.831,
+    "vrptw_cost": 517.32,
+    "reward": 20.922,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        88.30876945465918,
+        19.39127533465753
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 7,
+    "day": 0,
+    "day_name": "周一",
+    "accept_time": "19:23",
+    "start_time": "19:23",
+    "end_time": "20:55",
+    "window_start": "19:41",
+    "window_end": "22:22",
+    "task_type": "dangerous",
+    "task_type_code": 2,
+    "priority": 4,
+    "destination": 2,
+    "weight_kg": 24.41,
+    "truck_id": 3,
+    "truck_type": "dangerous",
+    "route": [
+      0,
+      2,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": true,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 56.778,
+    "empty_distance_km": 28.521,
+    "loaded_distance_km": 28.257,
+    "energy_used": 11.923,
+    "vrptw_cost": 283.89,
+    "reward": 31.125,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        71.56325346614544,
+        34.75400593464707
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 16,
+    "day": 0,
+    "day_name": "周一",
+    "accept_time": "20:12",
+    "start_time": "20:12",
+    "end_time": "21:16",
+    "window_start": "20:29",
+    "window_end": "23:06",
+    "task_type": "normal",
+    "task_type_code": 0,
+    "priority": 2,
+    "destination": 9,
+    "weight_kg": 94.49,
+    "truck_id": 1,
+    "truck_type": "general",
+    "route": [
+      0,
+      9,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": true,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 39.565,
+    "empty_distance_km": 19.971,
+    "loaded_distance_km": 19.594,
+    "energy_used": 7.122,
+    "vrptw_cost": 197.825,
+    "reward": 26.987,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        33.10031271205308,
+        41.67118160752343
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 5,
+    "day": 0,
+    "day_name": "周一",
+    "accept_time": "23:46",
+    "start_time": "23:46",
+    "end_time": "23:59",
+    "window_start": "23:59",
+    "window_end": "23:59",
+    "task_type": "normal",
+    "task_type_code": 0,
+    "priority": 2,
+    "destination": 11,
+    "weight_kg": 14.29,
+    "truck_id": 2,
+    "truck_type": "cold_chain",
+    "route": [
+      0,
+      11,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": false,
+    "timeout_minutes": 43,
+    "wait_minutes": 0,
+    "distance_km": 73.694,
+    "empty_distance_km": 38.093,
+    "loaded_distance_km": 35.601,
+    "energy_used": 14.739,
+    "vrptw_cost": 1228.47,
+    "reward": -88.017,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        50.632578447256336,
+        14.404697841797695
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 17,
+    "day": 0,
+    "day_name": "周一",
+    "accept_time": "23:53",
+    "start_time": "23:53",
+    "end_time": "23:59",
+    "window_start": "23:59",
+    "window_end": "23:59",
+    "task_type": "normal",
+    "task_type_code": 0,
+    "priority": 2,
+    "destination": 11,
+    "weight_kg": 62.99,
+    "truck_id": 4,
+    "truck_type": "large_general",
+    "route": [
+      0,
+      11,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": false,
+    "timeout_minutes": 56,
+    "wait_minutes": 0,
+    "distance_km": 73.694,
+    "empty_distance_km": 38.093,
+    "loaded_distance_km": 35.601,
+    "energy_used": 17.687,
+    "vrptw_cost": 1488.47,
+    "reward": -119.66,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        50.632578447256336,
+        14.404697841797695
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 1001,
+    "day": 1,
+    "day_name": "周二",
+    "accept_time": "00:17",
+    "start_time": "00:17",
+    "end_time": "02:00",
+    "window_start": "01:01",
+    "window_end": "03:36",
+    "task_type": "normal",
+    "task_type_code": 0,
+    "priority": 2,
+    "destination": 11,
+    "weight_kg": 88.28,
+    "truck_id": 1,
+    "truck_type": "general",
+    "route": [
+      0,
+      11,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": true,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 73.694,
+    "empty_distance_km": 38.093,
+    "loaded_distance_km": 35.601,
+    "energy_used": 13.265,
+    "vrptw_cost": 568.47,
+    "reward": 11.404,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        50.632578447256336,
+        14.404697841797695
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 1000,
+    "day": 1,
+    "day_name": "周二",
+    "accept_time": "00:32",
+    "start_time": "00:32",
+    "end_time": "02:27",
+    "window_start": "01:01",
+    "window_end": "02:59",
+    "task_type": "normal",
+    "task_type_code": 0,
+    "priority": 2,
+    "destination": 6,
+    "weight_kg": 70.77,
+    "truck_id": 0,
+    "truck_type": "general",
+    "route": [
+      0,
+      6,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": true,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 84.48,
+    "empty_distance_km": 42.24,
+    "loaded_distance_km": 42.24,
+    "energy_used": 15.206,
+    "vrptw_cost": 622.4,
+    "reward": 8.375,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        24.309470530119597,
+        78.54009005153289
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 1013,
+    "day": 1,
+    "day_name": "周二",
+    "accept_time": "03:21",
+    "start_time": "03:21",
+    "end_time": "06:00",
+    "window_start": "03:39",
+    "window_end": "06:03",
+    "task_type": "normal",
+    "task_type_code": 0,
+    "priority": 2,
+    "destination": 4,
+    "weight_kg": 22.73,
+    "truck_id": 3,
+    "truck_type": "dangerous",
+    "route": [
+      0,
+      4,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": true,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 107.436,
+    "empty_distance_km": 55.238,
+    "loaded_distance_km": 52.198,
+    "energy_used": 22.562,
+    "vrptw_cost": 737.18,
+    "reward": -0.223,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        11.450259307379838,
+        82.89549098101061
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 1008,
+    "day": 1,
+    "day_name": "周二",
+    "accept_time": "05:53",
+    "start_time": "05:53",
+    "end_time": "07:43",
+    "window_start": "06:16",
+    "window_end": "08:27",
+    "task_type": "normal",
+    "task_type_code": 0,
+    "priority": 2,
+    "destination": 11,
+    "weight_kg": 40.98,
+    "truck_id": 2,
+    "truck_type": "cold_chain",
+    "route": [
+      0,
+      11,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": true,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 73.694,
+    "empty_distance_km": 38.093,
+    "loaded_distance_km": 35.601,
+    "energy_used": 14.739,
+    "vrptw_cost": 568.47,
+    "reward": 11.183,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        50.632578447256336,
+        14.404697841797695
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 1016,
+    "day": 1,
+    "day_name": "周二",
+    "accept_time": "06:42",
+    "start_time": "07:43",
+    "end_time": "09:28",
+    "window_start": "06:54",
+    "window_end": "09:39",
+    "task_type": "cold_chain",
+    "task_type_code": 1,
+    "priority": 3,
+    "destination": 2,
+    "weight_kg": 51.88,
+    "truck_id": 2,
+    "truck_type": "cold_chain",
+    "route": [
+      0,
+      2,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 16,
+    "on_time": true,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 56.778,
+    "empty_distance_km": 28.521,
+    "loaded_distance_km": 28.257,
+    "energy_used": 11.356,
+    "vrptw_cost": 283.89,
+    "reward": 26.21,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        71.56325346614544,
+        34.75400593464707
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 1011,
+    "day": 1,
+    "day_name": "周二",
+    "accept_time": "09:41",
+    "start_time": "09:41",
+    "end_time": "10:51",
+    "window_start": "10:25",
+    "window_end": "11:45",
+    "task_type": "dangerous",
+    "task_type_code": 2,
+    "priority": 4,
+    "destination": 9,
+    "weight_kg": 29.38,
+    "truck_id": 3,
+    "truck_type": "dangerous",
+    "route": [
+      0,
+      9,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": true,
+    "timeout_minutes": 0,
+    "wait_minutes": 13,
+    "distance_km": 39.565,
+    "empty_distance_km": 19.971,
+    "loaded_distance_km": 19.594,
+    "energy_used": 8.309,
+    "vrptw_cost": 327.825,
+    "reward": 34.209,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        33.10031271205308,
+        41.67118160752343
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 1010,
+    "day": 1,
+    "day_name": "周二",
+    "accept_time": "12:12",
+    "start_time": "12:12",
+    "end_time": "15:03",
+    "window_start": "12:31",
+    "window_end": "14:12",
+    "task_type": "emergency",
+    "task_type_code": 3,
+    "priority": 5,
+    "destination": 4,
+    "weight_kg": 65.81,
+    "truck_id": 4,
+    "truck_type": "large_general",
+    "route": [
+      0,
+      4,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": false,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 107.436,
+    "empty_distance_km": 55.238,
+    "loaded_distance_km": 52.198,
+    "energy_used": 25.785,
+    "vrptw_cost": 737.18,
+    "reward": 14.294,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        11.450259307379838,
+        82.89549098101061
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 1002,
+    "day": 1,
+    "day_name": "周二",
+    "accept_time": "14:22",
+    "start_time": "14:22",
+    "end_time": "17:30",
+    "window_start": "15:01",
+    "window_end": "17:04",
+    "task_type": "dangerous",
+    "task_type_code": 2,
+    "priority": 4,
+    "destination": 8,
+    "weight_kg": 49.38,
+    "truck_id": 3,
+    "truck_type": "dangerous",
+    "route": [
+      0,
+      8,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": true,
+    "weather_delay_minutes": 54,
+    "on_time": false,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 89.077,
+    "empty_distance_km": 43.241,
+    "loaded_distance_km": 45.836,
+    "energy_used": 18.706,
+    "vrptw_cost": 445.385,
+    "reward": -60.01,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        28.90313373687884,
+        12.254427808370778
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 1009,
+    "day": 1,
+    "day_name": "周二",
+    "accept_time": "14:41",
+    "start_time": "14:41",
+    "end_time": "18:01",
+    "window_start": "15:01",
+    "window_end": "17:12",
+    "task_type": "normal",
+    "task_type_code": 0,
+    "priority": 2,
+    "destination": 4,
+    "weight_kg": 63.1,
+    "truck_id": 0,
+    "truck_type": "general",
+    "route": [
+      0,
+      4,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": true,
+    "weather_delay_minutes": 58,
+    "on_time": false,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 107.436,
+    "empty_distance_km": 55.238,
+    "loaded_distance_km": 52.198,
+    "energy_used": 19.338,
+    "vrptw_cost": 537.18,
+    "reward": -82.74,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        11.450259307379838,
+        82.89549098101061
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 1017,
+    "day": 1,
+    "day_name": "周二",
+    "accept_time": "15:26",
+    "start_time": "15:26",
+    "end_time": "17:48",
+    "window_start": "16:14",
+    "window_end": "17:23",
+    "task_type": "normal",
+    "task_type_code": 0,
+    "priority": 2,
+    "destination": 4,
+    "weight_kg": 89.37,
+    "truck_id": 1,
+    "truck_type": "general",
+    "route": [
+      0,
+      4,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": false,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 107.436,
+    "empty_distance_km": 55.238,
+    "loaded_distance_km": 52.198,
+    "energy_used": 19.338,
+    "vrptw_cost": 537.18,
+    "reward": 4.26,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        11.450259307379838,
+        82.89549098101061
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 1005,
+    "day": 1,
+    "day_name": "周二",
+    "accept_time": "15:29",
+    "start_time": "15:29",
+    "end_time": "16:43",
+    "window_start": "15:56",
+    "window_end": "17:19",
+    "task_type": "emergency",
+    "task_type_code": 3,
+    "priority": 5,
+    "destination": 9,
+    "weight_kg": 60.59,
+    "truck_id": 4,
+    "truck_type": "large_general",
+    "route": [
+      0,
+      9,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": true,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 39.565,
+    "empty_distance_km": 19.971,
+    "loaded_distance_km": 19.594,
+    "energy_used": 9.496,
+    "vrptw_cost": 197.825,
+    "reward": 41.631,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        33.10031271205308,
+        41.67118160752343
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 1003,
+    "day": 1,
+    "day_name": "周二",
+    "accept_time": "16:53",
+    "start_time": "16:53",
+    "end_time": "17:37",
+    "window_start": "17:14",
+    "window_end": "18:17",
+    "task_type": "normal",
+    "task_type_code": 0,
+    "priority": 2,
+    "destination": 7,
+    "weight_kg": 72.61,
+    "truck_id": 2,
+    "truck_type": "cold_chain",
+    "route": [
+      0,
+      7,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": true,
+    "timeout_minutes": 0,
+    "wait_minutes": 2,
+    "distance_km": 20.669,
+    "empty_distance_km": 10.189,
+    "loaded_distance_km": 10.48,
+    "energy_used": 4.134,
+    "vrptw_cost": 123.345,
+    "reward": 32.837,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        41.77027980323009,
+        55.14186681777776
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 1014,
+    "day": 1,
+    "day_name": "周二",
+    "accept_time": "18:14",
+    "start_time": "18:14",
+    "end_time": "20:20",
+    "window_start": "18:25",
+    "window_end": "20:12",
+    "task_type": "normal",
+    "task_type_code": 0,
+    "priority": 2,
+    "destination": 5,
+    "weight_kg": 80.91,
+    "truck_id": 0,
+    "truck_type": "general",
+    "route": [
+      0,
+      5,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 19,
+    "on_time": false,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 76.966,
+    "empty_distance_km": 39.046,
+    "loaded_distance_km": 37.92,
+    "energy_used": 13.854,
+    "vrptw_cost": 384.83,
+    "reward": 14.607,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        38.50741091594521,
+        85.74195246539811
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 1012,
+    "day": 1,
+    "day_name": "周二",
+    "accept_time": "19:31",
+    "start_time": "19:31",
+    "end_time": "21:40",
+    "window_start": "20:00",
+    "window_end": "22:30",
+    "task_type": "normal",
+    "task_type_code": 0,
+    "priority": 2,
+    "destination": 1,
+    "weight_kg": 60.34,
+    "truck_id": 1,
+    "truck_type": "general",
+    "route": [
+      0,
+      1,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": true,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 96.348,
+    "empty_distance_km": 46.576,
+    "loaded_distance_km": 49.772,
+    "energy_used": 17.343,
+    "vrptw_cost": 481.74,
+    "reward": 9.133,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        94.7201636072601,
+        59.229263041005495
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 1015,
+    "day": 1,
+    "day_name": "周二",
+    "accept_time": "19:39",
+    "start_time": "19:39",
+    "end_time": "22:04",
+    "window_start": "20:26",
+    "window_end": "23:13",
+    "task_type": "normal",
+    "task_type_code": 0,
+    "priority": 2,
+    "destination": 8,
+    "weight_kg": 83.62,
+    "truck_id": 4,
+    "truck_type": "large_general",
+    "route": [
+      0,
+      8,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": true,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 89.077,
+    "empty_distance_km": 43.241,
+    "loaded_distance_km": 45.836,
+    "energy_used": 21.378,
+    "vrptw_cost": 445.385,
+    "reward": 10.589,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        28.90313373687884,
+        12.254427808370778
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 1006,
+    "day": 1,
+    "day_name": "周二",
+    "accept_time": "21:41",
+    "start_time": "21:41",
+    "end_time": "23:29",
+    "window_start": "22:20",
+    "window_end": "23:59",
+    "task_type": "cold_chain",
+    "task_type_code": 1,
+    "priority": 3,
+    "destination": 3,
+    "weight_kg": 38.66,
+    "truck_id": 2,
+    "truck_type": "cold_chain",
+    "route": [
+      0,
+      3,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": true,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 71.634,
+    "empty_distance_km": 35.473,
+    "loaded_distance_km": 36.161,
+    "energy_used": 14.327,
+    "vrptw_cost": 358.17,
+    "reward": 21.498,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        29.954074522168074,
+        78.00428922236227
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 1007,
+    "day": 1,
+    "day_name": "周二",
+    "accept_time": "22:35",
+    "start_time": "22:35",
+    "end_time": "23:59",
+    "window_start": "22:55",
+    "window_end": "23:59",
+    "task_type": "normal",
+    "task_type_code": 0,
+    "priority": 2,
+    "destination": 4,
+    "weight_kg": 61.73,
+    "truck_id": 1,
+    "truck_type": "general",
+    "route": [
+      0,
+      4,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": false,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 107.436,
+    "empty_distance_km": 55.238,
+    "loaded_distance_km": 52.198,
+    "energy_used": 19.338,
+    "vrptw_cost": 537.18,
+    "reward": 4.26,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        11.450259307379838,
+        82.89549098101061
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 1004,
+    "day": 1,
+    "day_name": "周二",
+    "accept_time": "23:13",
+    "start_time": "23:13",
+    "end_time": "23:59",
+    "window_start": "23:36",
+    "window_end": "23:59",
+    "task_type": "normal",
+    "task_type_code": 0,
+    "priority": 2,
+    "destination": 4,
+    "weight_kg": 74.62,
+    "truck_id": 0,
+    "truck_type": "general",
+    "route": [
+      0,
+      4,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": false,
+    "timeout_minutes": 26,
+    "wait_minutes": 0,
+    "distance_km": 107.436,
+    "empty_distance_km": 55.238,
+    "loaded_distance_km": 52.198,
+    "energy_used": 19.338,
+    "vrptw_cost": 1057.18,
+    "reward": -58.14,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        11.450259307379838,
+        82.89549098101061
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 2011,
+    "day": 2,
+    "day_name": "周三",
+    "accept_time": "00:41",
+    "start_time": "00:41",
+    "end_time": "02:35",
+    "window_start": "00:54",
+    "window_end": "02:53",
+    "task_type": "normal",
+    "task_type_code": 0,
+    "priority": 2,
+    "destination": 11,
+    "weight_kg": 51.72,
+    "truck_id": 3,
+    "truck_type": "dangerous",
+    "route": [
+      0,
+      11,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": true,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 73.694,
+    "empty_distance_km": 38.093,
+    "loaded_distance_km": 35.601,
+    "energy_used": 15.476,
+    "vrptw_cost": 568.47,
+    "reward": 11.072,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        50.632578447256336,
+        14.404697841797695
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 2002,
+    "day": 2,
+    "day_name": "周三",
+    "accept_time": "01:18",
+    "start_time": "01:18",
+    "end_time": "02:02",
+    "window_start": "02:02",
+    "window_end": "03:34",
+    "task_type": "cold_chain",
+    "task_type_code": 1,
+    "priority": 3,
+    "destination": 7,
+    "weight_kg": 16.38,
+    "truck_id": 2,
+    "truck_type": "cold_chain",
+    "route": [
+      0,
+      7,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": true,
+    "timeout_minutes": 0,
+    "wait_minutes": 25,
+    "distance_km": 20.669,
+    "empty_distance_km": 10.189,
+    "loaded_distance_km": 10.48,
+    "energy_used": 4.134,
+    "vrptw_cost": 553.345,
+    "reward": 29.237,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        41.77027980323009,
+        55.14186681777776
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 2004,
+    "day": 2,
+    "day_name": "周三",
+    "accept_time": "03:47",
+    "start_time": "03:47",
+    "end_time": "04:34",
+    "window_start": "04:16",
+    "window_end": "07:01",
+    "task_type": "normal",
+    "task_type_code": 0,
+    "priority": 2,
+    "destination": 7,
+    "weight_kg": 31.17,
+    "truck_id": 4,
+    "truck_type": "large_general",
+    "route": [
+      0,
+      7,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": true,
+    "timeout_minutes": 0,
+    "wait_minutes": 9,
+    "distance_km": 20.669,
+    "empty_distance_km": 10.189,
+    "loaded_distance_km": 10.48,
+    "energy_used": 4.961,
+    "vrptw_cost": 393.345,
+    "reward": 27.313,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        41.77027980323009,
+        55.14186681777776
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 2014,
+    "day": 2,
+    "day_name": "周三",
+    "accept_time": "04:52",
+    "start_time": "04:52",
+    "end_time": "06:50",
+    "window_start": "05:39",
+    "window_end": "07:16",
+    "task_type": "dangerous",
+    "task_type_code": 2,
+    "priority": 4,
+    "destination": 5,
+    "weight_kg": 77.84,
+    "truck_id": 3,
+    "truck_type": "dangerous",
+    "route": [
+      0,
+      5,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": true,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 76.966,
+    "empty_distance_km": 39.046,
+    "loaded_distance_km": 37.92,
+    "energy_used": 16.163,
+    "vrptw_cost": 384.83,
+    "reward": 24.261,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        38.50741091594521,
+        85.74195246539811
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 2001,
+    "day": 2,
+    "day_name": "周三",
+    "accept_time": "05:50",
+    "start_time": "05:50",
+    "end_time": "08:00",
+    "window_start": "06:31",
+    "window_end": "08:18",
+    "task_type": "cold_chain",
+    "task_type_code": 1,
+    "priority": 3,
+    "destination": 8,
+    "weight_kg": 12.17,
+    "truck_id": 2,
+    "truck_type": "cold_chain",
+    "route": [
+      0,
+      8,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": true,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 89.077,
+    "empty_distance_km": 43.241,
+    "loaded_distance_km": 45.836,
+    "energy_used": 17.815,
+    "vrptw_cost": 445.385,
+    "reward": 16.124,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        28.90313373687884,
+        12.254427808370778
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 2012,
+    "day": 2,
+    "day_name": "周三",
+    "accept_time": "05:52",
+    "start_time": "05:52",
+    "end_time": "07:39",
+    "window_start": "06:41",
+    "window_end": "09:06",
+    "task_type": "dangerous",
+    "task_type_code": 2,
+    "priority": 4,
+    "destination": 5,
+    "weight_kg": 93.74,
+    "truck_id": 1,
+    "truck_type": "general",
+    "route": [
+      0,
+      5,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": true,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 76.966,
+    "empty_distance_km": 39.046,
+    "loaded_distance_km": 37.92,
+    "energy_used": 13.854,
+    "vrptw_cost": 584.83,
+    "reward": 20.607,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        38.50741091594521,
+        85.74195246539811
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 2005,
+    "day": 2,
+    "day_name": "周三",
+    "accept_time": "08:20",
+    "start_time": "08:20",
+    "end_time": "10:43",
+    "window_start": "08:39",
+    "window_end": "10:55",
+    "task_type": "normal",
+    "task_type_code": 0,
+    "priority": 2,
+    "destination": 8,
+    "weight_kg": 75.17,
+    "truck_id": 0,
+    "truck_type": "general",
+    "route": [
+      0,
+      8,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 23,
+    "on_time": true,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 89.077,
+    "empty_distance_km": 43.241,
+    "loaded_distance_km": 45.836,
+    "energy_used": 16.034,
+    "vrptw_cost": 645.385,
+    "reward": 7.391,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        28.90313373687884,
+        12.254427808370778
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 2017,
+    "day": 2,
+    "day_name": "周三",
+    "accept_time": "09:32",
+    "start_time": "09:32",
+    "end_time": "13:36",
+    "window_start": "09:57",
+    "window_end": "11:52",
+    "task_type": "emergency",
+    "task_type_code": 3,
+    "priority": 5,
+    "destination": 4,
+    "weight_kg": 33.22,
+    "truck_id": 4,
+    "truck_type": "large_general",
+    "route": [
+      0,
+      4,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": true,
+    "weather_delay_minutes": 73,
+    "on_time": false,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 107.436,
+    "empty_distance_km": 55.238,
+    "loaded_distance_km": 52.198,
+    "energy_used": 25.785,
+    "vrptw_cost": 537.18,
+    "reward": -91.206,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        11.450259307379838,
+        82.89549098101061
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 2007,
+    "day": 2,
+    "day_name": "周三",
+    "accept_time": "10:57",
+    "start_time": "10:57",
+    "end_time": "12:20",
+    "window_start": "11:32",
+    "window_end": "13:02",
+    "task_type": "normal",
+    "task_type_code": 0,
+    "priority": 2,
+    "destination": 10,
+    "weight_kg": 14.98,
+    "truck_id": 0,
+    "truck_type": "general",
+    "route": [
+      0,
+      10,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": true,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 56.911,
+    "empty_distance_km": 28.315,
+    "loaded_distance_km": 28.596,
+    "energy_used": 10.244,
+    "vrptw_cost": 284.555,
+    "reward": 21.446,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        25.82965399019472,
+        64.20388402541238
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 2016,
+    "day": 2,
+    "day_name": "周三",
+    "accept_time": "11:47",
+    "start_time": "11:47",
+    "end_time": "12:51",
+    "window_start": "12:07",
+    "window_end": "14:59",
+    "task_type": "normal",
+    "task_type_code": 0,
+    "priority": 2,
+    "destination": 9,
+    "weight_kg": 38.28,
+    "truck_id": 1,
+    "truck_type": "general",
+    "route": [
+      0,
+      9,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": true,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 39.565,
+    "empty_distance_km": 19.971,
+    "loaded_distance_km": 19.594,
+    "energy_used": 7.122,
+    "vrptw_cost": 197.825,
+    "reward": 26.987,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        33.10031271205308,
+        41.67118160752343
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 2015,
+    "day": 2,
+    "day_name": "周三",
+    "accept_time": "12:29",
+    "start_time": "12:29",
+    "end_time": "14:27",
+    "window_start": "13:11",
+    "window_end": "15:26",
+    "task_type": "dangerous",
+    "task_type_code": 2,
+    "priority": 4,
+    "destination": 5,
+    "weight_kg": 54.35,
+    "truck_id": 3,
+    "truck_type": "dangerous",
+    "route": [
+      0,
+      5,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": true,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 76.966,
+    "empty_distance_km": 39.046,
+    "loaded_distance_km": 37.92,
+    "energy_used": 16.163,
+    "vrptw_cost": 384.83,
+    "reward": 24.261,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        38.50741091594521,
+        85.74195246539811
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 2010,
+    "day": 2,
+    "day_name": "周三",
+    "accept_time": "12:32",
+    "start_time": "12:32",
+    "end_time": "14:12",
+    "window_start": "13:09",
+    "window_end": "14:53",
+    "task_type": "normal",
+    "task_type_code": 0,
+    "priority": 2,
+    "destination": 3,
+    "weight_kg": 51.41,
+    "truck_id": 0,
+    "truck_type": "general",
+    "route": [
+      0,
+      3,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": true,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 71.634,
+    "empty_distance_km": 35.473,
+    "loaded_distance_km": 36.161,
+    "energy_used": 12.894,
+    "vrptw_cost": 358.17,
+    "reward": 16.713,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        29.954074522168074,
+        78.00428922236227
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 2000,
+    "day": 2,
+    "day_name": "周三",
+    "accept_time": "15:42",
+    "start_time": "15:42",
+    "end_time": "17:45",
+    "window_start": "16:00",
+    "window_end": "17:52",
+    "task_type": "normal",
+    "task_type_code": 0,
+    "priority": 2,
+    "destination": 11,
+    "weight_kg": 74.73,
+    "truck_id": 4,
+    "truck_type": "large_general",
+    "route": [
+      0,
+      11,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": true,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 73.694,
+    "empty_distance_km": 38.093,
+    "loaded_distance_km": 35.601,
+    "energy_used": 17.687,
+    "vrptw_cost": 368.47,
+    "reward": 14.74,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        50.632578447256336,
+        14.404697841797695
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 2008,
+    "day": 2,
+    "day_name": "周三",
+    "accept_time": "16:12",
+    "start_time": "16:12",
+    "end_time": "16:56",
+    "window_start": "16:31",
+    "window_end": "18:44",
+    "task_type": "cold_chain",
+    "task_type_code": 1,
+    "priority": 3,
+    "destination": 7,
+    "weight_kg": 93.9,
+    "truck_id": 2,
+    "truck_type": "cold_chain",
+    "route": [
+      0,
+      7,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": true,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 20.669,
+    "empty_distance_km": 10.189,
+    "loaded_distance_km": 10.48,
+    "energy_used": 4.134,
+    "vrptw_cost": 103.345,
+    "reward": 38.237,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        41.77027980323009,
+        55.14186681777776
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 2006,
+    "day": 2,
+    "day_name": "周三",
+    "accept_time": "17:52",
+    "start_time": "17:52",
+    "end_time": "20:36",
+    "window_start": "18:37",
+    "window_end": "20:03",
+    "task_type": "cold_chain",
+    "task_type_code": 1,
+    "priority": 3,
+    "destination": 1,
+    "weight_kg": 22.03,
+    "truck_id": 2,
+    "truck_type": "cold_chain",
+    "route": [
+      0,
+      1,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 25,
+    "on_time": false,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 96.348,
+    "empty_distance_km": 46.576,
+    "loaded_distance_km": 49.772,
+    "energy_used": 19.27,
+    "vrptw_cost": 481.74,
+    "reward": 13.844,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        94.7201636072601,
+        59.229263041005495
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 2009,
+    "day": 2,
+    "day_name": "周三",
+    "accept_time": "19:41",
+    "start_time": "19:41",
+    "end_time": "21:41",
+    "window_start": "20:11",
+    "window_end": "22:18",
+    "task_type": "emergency",
+    "task_type_code": 3,
+    "priority": 5,
+    "destination": 8,
+    "weight_kg": 31.62,
+    "truck_id": 1,
+    "truck_type": "general",
+    "route": [
+      0,
+      8,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": true,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 89.077,
+    "empty_distance_km": 43.241,
+    "loaded_distance_km": 45.836,
+    "energy_used": 16.034,
+    "vrptw_cost": 445.385,
+    "reward": 26.391,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        28.90313373687884,
+        12.254427808370778
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 2013,
+    "day": 2,
+    "day_name": "周三",
+    "accept_time": "19:53",
+    "start_time": "19:53",
+    "end_time": "22:02",
+    "window_start": "20:30",
+    "window_end": "21:35",
+    "task_type": "normal",
+    "task_type_code": 0,
+    "priority": 2,
+    "destination": 6,
+    "weight_kg": 40.97,
+    "truck_id": 3,
+    "truck_type": "dangerous",
+    "route": [
+      0,
+      6,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": false,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 84.48,
+    "empty_distance_km": 42.24,
+    "loaded_distance_km": 42.24,
+    "energy_used": 17.741,
+    "vrptw_cost": 422.4,
+    "reward": 11.995,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        24.309470530119597,
+        78.54009005153289
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 2003,
+    "day": 2,
+    "day_name": "周三",
+    "accept_time": "22:27",
+    "start_time": "22:27",
+    "end_time": "23:59",
+    "window_start": "22:55",
+    "window_end": "23:59",
+    "task_type": "normal",
+    "task_type_code": 0,
+    "priority": 2,
+    "destination": 4,
+    "weight_kg": 86.87,
+    "truck_id": 1,
+    "truck_type": "general",
+    "route": [
+      0,
+      4,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": false,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 107.436,
+    "empty_distance_km": 55.238,
+    "loaded_distance_km": 52.198,
+    "energy_used": 19.338,
+    "vrptw_cost": 537.18,
+    "reward": 4.26,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        11.450259307379838,
+        82.89549098101061
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 3003,
+    "day": 3,
+    "day_name": "周四",
+    "accept_time": "01:44",
+    "start_time": "01:44",
+    "end_time": "03:07",
+    "window_start": "02:18",
+    "window_end": "04:22",
+    "task_type": "normal",
+    "task_type_code": 0,
+    "priority": 2,
+    "destination": 2,
+    "weight_kg": 25.28,
+    "truck_id": 0,
+    "truck_type": "general",
+    "route": [
+      0,
+      2,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": true,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 56.778,
+    "empty_distance_km": 28.521,
+    "loaded_distance_km": 28.257,
+    "energy_used": 10.22,
+    "vrptw_cost": 483.89,
+    "reward": 17.381,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        71.56325346614544,
+        34.75400593464707
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 3007,
+    "day": 3,
+    "day_name": "周四",
+    "accept_time": "01:45",
+    "start_time": "01:45",
+    "end_time": "04:24",
+    "window_start": "02:09",
+    "window_end": "03:52",
+    "task_type": "dangerous",
+    "task_type_code": 2,
+    "priority": 4,
+    "destination": 4,
+    "weight_kg": 85.11,
+    "truck_id": 3,
+    "truck_type": "dangerous",
+    "route": [
+      0,
+      4,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": false,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 107.436,
+    "empty_distance_km": 55.238,
+    "loaded_distance_km": 52.198,
+    "energy_used": 22.562,
+    "vrptw_cost": 737.18,
+    "reward": 9.777,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        11.450259307379838,
+        82.89549098101061
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 3015,
+    "day": 3,
+    "day_name": "周四",
+    "accept_time": "03:35",
+    "start_time": "03:35",
+    "end_time": "06:21",
+    "window_start": "03:58",
+    "window_end": "05:34",
+    "task_type": "normal",
+    "task_type_code": 0,
+    "priority": 2,
+    "destination": 12,
+    "weight_kg": 42.73,
+    "truck_id": 4,
+    "truck_type": "large_general",
+    "route": [
+      0,
+      12,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": false,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 103.464,
+    "empty_distance_km": 50.016,
+    "loaded_distance_km": 53.448,
+    "energy_used": 24.831,
+    "vrptw_cost": 717.32,
+    "reward": 1.922,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        88.30876945465918,
+        19.39127533465753
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 3017,
+    "day": 3,
+    "day_name": "周四",
+    "accept_time": "04:58",
+    "start_time": "04:58",
+    "end_time": "06:21",
+    "window_start": "05:46",
+    "window_end": "06:59",
+    "task_type": "normal",
+    "task_type_code": 0,
+    "priority": 2,
+    "destination": 2,
+    "weight_kg": 20.33,
+    "truck_id": 0,
+    "truck_type": "general",
+    "route": [
+      0,
+      2,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": true,
+    "timeout_minutes": 0,
+    "wait_minutes": 10,
+    "distance_km": 56.778,
+    "empty_distance_km": 28.521,
+    "loaded_distance_km": 28.257,
+    "energy_used": 10.22,
+    "vrptw_cost": 383.89,
+    "reward": 19.381,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        71.56325346614544,
+        34.75400593464707
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 3002,
+    "day": 3,
+    "day_name": "周四",
+    "accept_time": "05:54",
+    "start_time": "05:54",
+    "end_time": "08:16",
+    "window_start": "06:24",
+    "window_end": "09:11",
+    "task_type": "normal",
+    "task_type_code": 0,
+    "priority": 2,
+    "destination": 4,
+    "weight_kg": 61.53,
+    "truck_id": 1,
+    "truck_type": "general",
+    "route": [
+      0,
+      4,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": true,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 107.436,
+    "empty_distance_km": 55.238,
+    "loaded_distance_km": 52.198,
+    "energy_used": 19.338,
+    "vrptw_cost": 737.18,
+    "reward": 0.26,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        11.450259307379838,
+        82.89549098101061
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 3014,
+    "day": 3,
+    "day_name": "周四",
+    "accept_time": "07:21",
+    "start_time": "07:21",
+    "end_time": "09:48",
+    "window_start": "07:35",
+    "window_end": "10:34",
+    "task_type": "normal",
+    "task_type_code": 0,
+    "priority": 2,
+    "destination": 11,
+    "weight_kg": 69.37,
+    "truck_id": 4,
+    "truck_type": "large_general",
+    "route": [
+      0,
+      11,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 24,
+    "on_time": true,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 73.694,
+    "empty_distance_km": 38.093,
+    "loaded_distance_km": 35.601,
+    "energy_used": 17.687,
+    "vrptw_cost": 368.47,
+    "reward": 14.74,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        50.632578447256336,
+        14.404697841797695
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 3013,
+    "day": 3,
+    "day_name": "周四",
+    "accept_time": "09:09",
+    "start_time": "09:09",
+    "end_time": "10:57",
+    "window_start": "09:42",
+    "window_end": "10:56",
+    "task_type": "normal",
+    "task_type_code": 0,
+    "priority": 2,
+    "destination": 3,
+    "weight_kg": 79.23,
+    "truck_id": 2,
+    "truck_type": "cold_chain",
+    "route": [
+      0,
+      3,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": false,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 71.634,
+    "empty_distance_km": 35.473,
+    "loaded_distance_km": 36.161,
+    "energy_used": 14.327,
+    "vrptw_cost": 558.17,
+    "reward": 12.498,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        29.954074522168074,
+        78.00428922236227
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 3005,
+    "day": 3,
+    "day_name": "周四",
+    "accept_time": "12:32",
+    "start_time": "12:32",
+    "end_time": "14:24",
+    "window_start": "13:19",
+    "window_end": "16:00",
+    "task_type": "emergency",
+    "task_type_code": 3,
+    "priority": 5,
+    "destination": 3,
+    "weight_kg": 28.07,
+    "truck_id": 3,
+    "truck_type": "dangerous",
+    "route": [
+      0,
+      3,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": true,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 71.634,
+    "empty_distance_km": 35.473,
+    "loaded_distance_km": 36.161,
+    "energy_used": 15.043,
+    "vrptw_cost": 358.17,
+    "reward": 31.391,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        29.954074522168074,
+        78.00428922236227
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 3016,
+    "day": 3,
+    "day_name": "周四",
+    "accept_time": "12:52",
+    "start_time": "12:52",
+    "end_time": "14:46",
+    "window_start": "13:25",
+    "window_end": "15:14",
+    "task_type": "cold_chain",
+    "task_type_code": 1,
+    "priority": 3,
+    "destination": 5,
+    "weight_kg": 16.49,
+    "truck_id": 2,
+    "truck_type": "cold_chain",
+    "route": [
+      0,
+      5,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": true,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 76.966,
+    "empty_distance_km": 39.046,
+    "loaded_distance_km": 37.92,
+    "energy_used": 15.393,
+    "vrptw_cost": 384.83,
+    "reward": 19.376,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        38.50741091594521,
+        85.74195246539811
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 3004,
+    "day": 3,
+    "day_name": "周四",
+    "accept_time": "15:22",
+    "start_time": "15:22",
+    "end_time": "17:22",
+    "window_start": "15:48",
+    "window_end": "18:08",
+    "task_type": "normal",
+    "task_type_code": 0,
+    "priority": 2,
+    "destination": 3,
+    "weight_kg": 78.96,
+    "truck_id": 4,
+    "truck_type": "large_general",
+    "route": [
+      0,
+      3,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": true,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 71.634,
+    "empty_distance_km": 35.473,
+    "loaded_distance_km": 36.161,
+    "energy_used": 17.192,
+    "vrptw_cost": 358.17,
+    "reward": 16.069,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        29.954074522168074,
+        78.00428922236227
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 3009,
+    "day": 3,
+    "day_name": "周四",
+    "accept_time": "15:27",
+    "start_time": "15:27",
+    "end_time": "16:50",
+    "window_start": "15:56",
+    "window_end": "17:27",
+    "task_type": "normal",
+    "task_type_code": 0,
+    "priority": 2,
+    "destination": 10,
+    "weight_kg": 72.58,
+    "truck_id": 0,
+    "truck_type": "general",
+    "route": [
+      0,
+      10,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": true,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 56.911,
+    "empty_distance_km": 28.315,
+    "loaded_distance_km": 28.596,
+    "energy_used": 10.244,
+    "vrptw_cost": 284.555,
+    "reward": 21.446,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        25.82965399019472,
+        64.20388402541238
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 3000,
+    "day": 3,
+    "day_name": "周四",
+    "accept_time": "16:37",
+    "start_time": "16:37",
+    "end_time": "18:51",
+    "window_start": "17:24",
+    "window_end": "18:38",
+    "task_type": "dangerous",
+    "task_type_code": 2,
+    "priority": 4,
+    "destination": 8,
+    "weight_kg": 38.55,
+    "truck_id": 3,
+    "truck_type": "dangerous",
+    "route": [
+      0,
+      8,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": false,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 89.077,
+    "empty_distance_km": 43.241,
+    "loaded_distance_km": 45.836,
+    "energy_used": 18.706,
+    "vrptw_cost": 445.385,
+    "reward": 20.99,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        28.90313373687884,
+        12.254427808370778
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 3001,
+    "day": 3,
+    "day_name": "周四",
+    "accept_time": "16:43",
+    "start_time": "16:43",
+    "end_time": "18:26",
+    "window_start": "17:20",
+    "window_end": "20:05",
+    "task_type": "normal",
+    "task_type_code": 0,
+    "priority": 2,
+    "destination": 11,
+    "weight_kg": 68.46,
+    "truck_id": 1,
+    "truck_type": "general",
+    "route": [
+      0,
+      11,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": true,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 73.694,
+    "empty_distance_km": 38.093,
+    "loaded_distance_km": 35.601,
+    "energy_used": 13.265,
+    "vrptw_cost": 368.47,
+    "reward": 15.404,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        50.632578447256336,
+        14.404697841797695
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 3012,
+    "day": 3,
+    "day_name": "周四",
+    "accept_time": "17:17",
+    "start_time": "17:17",
+    "end_time": "19:40",
+    "window_start": "17:46",
+    "window_end": "19:19",
+    "task_type": "emergency",
+    "task_type_code": 3,
+    "priority": 5,
+    "destination": 8,
+    "weight_kg": 50.31,
+    "truck_id": 0,
+    "truck_type": "general",
+    "route": [
+      0,
+      8,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 23,
+    "on_time": false,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 89.077,
+    "empty_distance_km": 43.241,
+    "loaded_distance_km": 45.836,
+    "energy_used": 16.034,
+    "vrptw_cost": 445.385,
+    "reward": 26.391,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        28.90313373687884,
+        12.254427808370778
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 3010,
+    "day": 3,
+    "day_name": "周四",
+    "accept_time": "18:55",
+    "start_time": "18:55",
+    "end_time": "21:40",
+    "window_start": "19:14",
+    "window_end": "20:24",
+    "task_type": "normal",
+    "task_type_code": 0,
+    "priority": 2,
+    "destination": 6,
+    "weight_kg": 45.5,
+    "truck_id": 4,
+    "truck_type": "large_general",
+    "route": [
+      0,
+      6,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 26,
+    "on_time": false,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 84.48,
+    "empty_distance_km": 42.24,
+    "loaded_distance_km": 42.24,
+    "energy_used": 20.275,
+    "vrptw_cost": 422.4,
+    "reward": 11.615,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        24.309470530119597,
+        78.54009005153289
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 3008,
+    "day": 3,
+    "day_name": "周四",
+    "accept_time": "19:01",
+    "start_time": "19:01",
+    "end_time": "20:44",
+    "window_start": "19:34",
+    "window_end": "22:02",
+    "task_type": "emergency",
+    "task_type_code": 3,
+    "priority": 5,
+    "destination": 11,
+    "weight_kg": 91.19,
+    "truck_id": 1,
+    "truck_type": "general",
+    "route": [
+      0,
+      11,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": true,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 73.694,
+    "empty_distance_km": 38.093,
+    "loaded_distance_km": 35.601,
+    "energy_used": 13.265,
+    "vrptw_cost": 368.47,
+    "reward": 30.404,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        50.632578447256336,
+        14.404697841797695
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 3011,
+    "day": 3,
+    "day_name": "周四",
+    "accept_time": "19:20",
+    "start_time": "19:20",
+    "end_time": "21:08",
+    "window_start": "20:07",
+    "window_end": "22:56",
+    "task_type": "cold_chain",
+    "task_type_code": 1,
+    "priority": 3,
+    "destination": 3,
+    "weight_kg": 23.88,
+    "truck_id": 2,
+    "truck_type": "cold_chain",
+    "route": [
+      0,
+      3,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": true,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 71.634,
+    "empty_distance_km": 35.473,
+    "loaded_distance_km": 36.161,
+    "energy_used": 14.327,
+    "vrptw_cost": 358.17,
+    "reward": 21.498,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        29.954074522168074,
+        78.00428922236227
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 3006,
+    "day": 3,
+    "day_name": "周四",
+    "accept_time": "22:18",
+    "start_time": "22:18",
+    "end_time": "23:59",
+    "window_start": "23:04",
+    "window_end": "23:59",
+    "task_type": "normal",
+    "task_type_code": 0,
+    "priority": 2,
+    "destination": 3,
+    "weight_kg": 37.77,
+    "truck_id": 3,
+    "truck_type": "dangerous",
+    "route": [
+      0,
+      3,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": false,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 71.634,
+    "empty_distance_km": 35.473,
+    "loaded_distance_km": 36.161,
+    "energy_used": 15.043,
+    "vrptw_cost": 358.17,
+    "reward": 16.391,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        29.954074522168074,
+        78.00428922236227
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 4001,
+    "day": 4,
+    "day_name": "周五",
+    "accept_time": "00:17",
+    "start_time": "00:17",
+    "end_time": "02:34",
+    "window_start": "00:41",
+    "window_end": "02:17",
+    "task_type": "normal",
+    "task_type_code": 0,
+    "priority": 2,
+    "destination": 12,
+    "weight_kg": 11.48,
+    "truck_id": 0,
+    "truck_type": "general",
+    "route": [
+      0,
+      12,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": false,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 103.464,
+    "empty_distance_km": 50.016,
+    "loaded_distance_km": 53.448,
+    "energy_used": 18.624,
+    "vrptw_cost": 717.32,
+    "reward": 2.854,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        88.30876945465918,
+        19.39127533465753
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 4005,
+    "day": 4,
+    "day_name": "周五",
+    "accept_time": "00:43",
+    "start_time": "00:43",
+    "end_time": "02:51",
+    "window_start": "01:06",
+    "window_end": "03:40",
+    "task_type": "normal",
+    "task_type_code": 0,
+    "priority": 2,
+    "destination": 5,
+    "weight_kg": 93.55,
+    "truck_id": 4,
+    "truck_type": "large_general",
+    "route": [
+      0,
+      5,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": true,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 76.966,
+    "empty_distance_km": 39.046,
+    "loaded_distance_km": 37.92,
+    "energy_used": 18.472,
+    "vrptw_cost": 584.83,
+    "reward": 9.914,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        38.50741091594521,
+        85.74195246539811
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 4012,
+    "day": 4,
+    "day_name": "周五",
+    "accept_time": "03:07",
+    "start_time": "03:07",
+    "end_time": "03:49",
+    "window_start": "03:42",
+    "window_end": "05:33",
+    "task_type": "normal",
+    "task_type_code": 0,
+    "priority": 2,
+    "destination": 7,
+    "weight_kg": 48.31,
+    "truck_id": 1,
+    "truck_type": "general",
+    "route": [
+      0,
+      7,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": true,
+    "timeout_minutes": 0,
+    "wait_minutes": 17,
+    "distance_km": 20.669,
+    "empty_distance_km": 10.189,
+    "loaded_distance_km": 10.48,
+    "energy_used": 3.72,
+    "vrptw_cost": 473.345,
+    "reward": 25.899,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        41.77027980323009,
+        55.14186681777776
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 4016,
+    "day": 4,
+    "day_name": "周五",
+    "accept_time": "03:17",
+    "start_time": "03:17",
+    "end_time": "05:05",
+    "window_start": "03:29",
+    "window_end": "05:59",
+    "task_type": "normal",
+    "task_type_code": 0,
+    "priority": 2,
+    "destination": 3,
+    "weight_kg": 30.17,
+    "truck_id": 2,
+    "truck_type": "cold_chain",
+    "route": [
+      0,
+      3,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": true,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 71.634,
+    "empty_distance_km": 35.473,
+    "loaded_distance_km": 36.161,
+    "energy_used": 14.327,
+    "vrptw_cost": 558.17,
+    "reward": 12.498,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        29.954074522168074,
+        78.00428922236227
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 4014,
+    "day": 4,
+    "day_name": "周五",
+    "accept_time": "04:27",
+    "start_time": "04:27",
+    "end_time": "06:50",
+    "window_start": "04:58",
+    "window_end": "07:42",
+    "task_type": "normal",
+    "task_type_code": 0,
+    "priority": 2,
+    "destination": 1,
+    "weight_kg": 75.14,
+    "truck_id": 3,
+    "truck_type": "dangerous",
+    "route": [
+      0,
+      1,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": true,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 96.348,
+    "empty_distance_km": 46.576,
+    "loaded_distance_km": 49.772,
+    "energy_used": 20.233,
+    "vrptw_cost": 681.74,
+    "reward": 4.7,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        94.7201636072601,
+        59.229263041005495
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 4017,
+    "day": 4,
+    "day_name": "周五",
+    "accept_time": "06:26",
+    "start_time": "06:26",
+    "end_time": "08:21",
+    "window_start": "07:08",
+    "window_end": "09:36",
+    "task_type": "normal",
+    "task_type_code": 0,
+    "priority": 2,
+    "destination": 6,
+    "weight_kg": 45.06,
+    "truck_id": 0,
+    "truck_type": "general",
+    "route": [
+      0,
+      6,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": true,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 84.48,
+    "empty_distance_km": 42.24,
+    "loaded_distance_km": 42.24,
+    "energy_used": 15.206,
+    "vrptw_cost": 422.4,
+    "reward": 12.375,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        24.309470530119597,
+        78.54009005153289
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 4008,
+    "day": 4,
+    "day_name": "周五",
+    "accept_time": "09:08",
+    "start_time": "09:08",
+    "end_time": "11:44",
+    "window_start": "09:26",
+    "window_end": "10:44",
+    "task_type": "normal",
+    "task_type_code": 0,
+    "priority": 2,
+    "destination": 1,
+    "weight_kg": 74.31,
+    "truck_id": 4,
+    "truck_type": "large_general",
+    "route": [
+      0,
+      1,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": false,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 96.348,
+    "empty_distance_km": 46.576,
+    "loaded_distance_km": 49.772,
+    "energy_used": 23.124,
+    "vrptw_cost": 481.74,
+    "reward": 8.266,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        94.7201636072601,
+        59.229263041005495
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 4009,
+    "day": 4,
+    "day_name": "周五",
+    "accept_time": "10:36",
+    "start_time": "10:36",
+    "end_time": "12:19",
+    "window_start": "11:12",
+    "window_end": "13:52",
+    "task_type": "emergency",
+    "task_type_code": 3,
+    "priority": 5,
+    "destination": 11,
+    "weight_kg": 41.27,
+    "truck_id": 1,
+    "truck_type": "general",
+    "route": [
+      0,
+      11,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": true,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 73.694,
+    "empty_distance_km": 38.093,
+    "loaded_distance_km": 35.601,
+    "energy_used": 13.265,
+    "vrptw_cost": 368.47,
+    "reward": 30.404,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        50.632578447256336,
+        14.404697841797695
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 4003,
+    "day": 4,
+    "day_name": "周五",
+    "accept_time": "16:17",
+    "start_time": "16:17",
+    "end_time": "18:44",
+    "window_start": "16:57",
+    "window_end": "18:01",
+    "task_type": "cold_chain",
+    "task_type_code": 1,
+    "priority": 3,
+    "destination": 12,
+    "weight_kg": 81.56,
+    "truck_id": 2,
+    "truck_type": "cold_chain",
+    "route": [
+      0,
+      12,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": false,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 103.464,
+    "empty_distance_km": 50.016,
+    "loaded_distance_km": 53.448,
+    "energy_used": 20.693,
+    "vrptw_cost": 517.32,
+    "reward": 11.543,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        88.30876945465918,
+        19.39127533465753
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 4013,
+    "day": 4,
+    "day_name": "周五",
+    "accept_time": "16:50",
+    "start_time": "16:50",
+    "end_time": "18:42",
+    "window_start": "17:07",
+    "window_end": "18:31",
+    "task_type": "dangerous",
+    "task_type_code": 2,
+    "priority": 4,
+    "destination": 3,
+    "weight_kg": 90.03,
+    "truck_id": 3,
+    "truck_type": "dangerous",
+    "route": [
+      0,
+      3,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": false,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 71.634,
+    "empty_distance_km": 35.473,
+    "loaded_distance_km": 36.161,
+    "energy_used": 15.043,
+    "vrptw_cost": 358.17,
+    "reward": 26.391,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        29.954074522168074,
+        78.00428922236227
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 4010,
+    "day": 4,
+    "day_name": "周五",
+    "accept_time": "16:59",
+    "start_time": "18:42",
+    "end_time": "20:30",
+    "window_start": "17:16",
+    "window_end": "18:36",
+    "task_type": "dangerous",
+    "task_type_code": 2,
+    "priority": 4,
+    "destination": 2,
+    "weight_kg": 10.59,
+    "truck_id": 3,
+    "truck_type": "dangerous",
+    "route": [
+      0,
+      2,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 16,
+    "on_time": false,
+    "timeout_minutes": 62,
+    "wait_minutes": 0,
+    "distance_km": 56.778,
+    "empty_distance_km": 28.521,
+    "loaded_distance_km": 28.257,
+    "energy_used": 11.923,
+    "vrptw_cost": 1523.89,
+    "reward": -117.675,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        71.56325346614544,
+        34.75400593464707
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 4006,
+    "day": 4,
+    "day_name": "周五",
+    "accept_time": "17:41",
+    "start_time": "20:30",
+    "end_time": "23:09",
+    "window_start": "18:24",
+    "window_end": "19:34",
+    "task_type": "dangerous",
+    "task_type_code": 2,
+    "priority": 4,
+    "destination": 4,
+    "weight_kg": 47.04,
+    "truck_id": 3,
+    "truck_type": "dangerous",
+    "route": [
+      0,
+      4,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": false,
+    "timeout_minutes": 136,
+    "wait_minutes": 0,
+    "distance_km": 107.436,
+    "empty_distance_km": 55.238,
+    "loaded_distance_km": 52.198,
+    "energy_used": 22.562,
+    "vrptw_cost": 3257.18,
+    "reward": -312.623,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        11.450259307379838,
+        82.89549098101061
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 4015,
+    "day": 4,
+    "day_name": "周五",
+    "accept_time": "18:20",
+    "start_time": "18:20",
+    "end_time": "19:34",
+    "window_start": "18:59",
+    "window_end": "21:32",
+    "task_type": "normal",
+    "task_type_code": 0,
+    "priority": 2,
+    "destination": 9,
+    "weight_kg": 39.13,
+    "truck_id": 0,
+    "truck_type": "general",
+    "route": [
+      0,
+      9,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 10,
+    "on_time": true,
+    "timeout_minutes": 0,
+    "wait_minutes": 6,
+    "distance_km": 39.565,
+    "empty_distance_km": 19.971,
+    "loaded_distance_km": 19.594,
+    "energy_used": 7.122,
+    "vrptw_cost": 257.825,
+    "reward": 25.787,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        33.10031271205308,
+        41.67118160752343
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 4004,
+    "day": 4,
+    "day_name": "周五",
+    "accept_time": "19:40",
+    "start_time": "19:40",
+    "end_time": "21:48",
+    "window_start": "20:08",
+    "window_end": "22:37",
+    "task_type": "normal",
+    "task_type_code": 0,
+    "priority": 2,
+    "destination": 5,
+    "weight_kg": 72.56,
+    "truck_id": 4,
+    "truck_type": "large_general",
+    "route": [
+      0,
+      5,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": true,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 76.966,
+    "empty_distance_km": 39.046,
+    "loaded_distance_km": 37.92,
+    "energy_used": 18.472,
+    "vrptw_cost": 384.83,
+    "reward": 13.914,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        38.50741091594521,
+        85.74195246539811
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 4011,
+    "day": 4,
+    "day_name": "周五",
+    "accept_time": "20:35",
+    "start_time": "20:35",
+    "end_time": "22:35",
+    "window_start": "21:08",
+    "window_end": "23:28",
+    "task_type": "emergency",
+    "task_type_code": 3,
+    "priority": 5,
+    "destination": 8,
+    "weight_kg": 68.09,
+    "truck_id": 1,
+    "truck_type": "general",
+    "route": [
+      0,
+      8,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": true,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 89.077,
+    "empty_distance_km": 43.241,
+    "loaded_distance_km": 45.836,
+    "energy_used": 16.034,
+    "vrptw_cost": 445.385,
+    "reward": 26.391,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        28.90313373687884,
+        12.254427808370778
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 4000,
+    "day": 4,
+    "day_name": "周五",
+    "accept_time": "20:57",
+    "start_time": "20:57",
+    "end_time": "22:04",
+    "window_start": "21:12",
+    "window_end": "23:30",
+    "task_type": "normal",
+    "task_type_code": 0,
+    "priority": 2,
+    "destination": 9,
+    "weight_kg": 50.62,
+    "truck_id": 2,
+    "truck_type": "cold_chain",
+    "route": [
+      0,
+      9,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": true,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 39.565,
+    "empty_distance_km": 19.971,
+    "loaded_distance_km": 19.594,
+    "energy_used": 7.913,
+    "vrptw_cost": 197.825,
+    "reward": 26.868,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        33.10031271205308,
+        41.67118160752343
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 4002,
+    "day": 4,
+    "day_name": "周五",
+    "accept_time": "22:57",
+    "start_time": "22:57",
+    "end_time": "23:59",
+    "window_start": "23:37",
+    "window_end": "23:59",
+    "task_type": "cold_chain",
+    "task_type_code": 1,
+    "priority": 3,
+    "destination": 2,
+    "weight_kg": 62.68,
+    "truck_id": 2,
+    "truck_type": "cold_chain",
+    "route": [
+      0,
+      2,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": false,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 56.778,
+    "empty_distance_km": 28.521,
+    "loaded_distance_km": 28.257,
+    "energy_used": 11.356,
+    "vrptw_cost": 283.89,
+    "reward": 26.21,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        71.56325346614544,
+        34.75400593464707
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 4007,
+    "day": 4,
+    "day_name": "周五",
+    "accept_time": "22:58",
+    "start_time": "23:59",
+    "end_time": "23:59",
+    "window_start": "23:16",
+    "window_end": "23:59",
+    "task_type": "cold_chain",
+    "task_type_code": 1,
+    "priority": 3,
+    "destination": 12,
+    "weight_kg": 60.37,
+    "truck_id": 2,
+    "truck_type": "cold_chain",
+    "route": [
+      0,
+      12,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": false,
+    "timeout_minutes": 105,
+    "wait_minutes": 0,
+    "distance_km": 103.464,
+    "empty_distance_km": 50.016,
+    "loaded_distance_km": 53.448,
+    "energy_used": 20.693,
+    "vrptw_cost": 2617.32,
+    "reward": -240.457,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        88.30876945465918,
+        19.39127533465753
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 5007,
+    "day": 5,
+    "day_name": "周六",
+    "accept_time": "01:15",
+    "start_time": "01:15",
+    "end_time": "02:58",
+    "window_start": "01:56",
+    "window_end": "03:56",
+    "task_type": "normal",
+    "task_type_code": 0,
+    "priority": 2,
+    "destination": 11,
+    "weight_kg": 70.31,
+    "truck_id": 0,
+    "truck_type": "general",
+    "route": [
+      0,
+      11,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": true,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 73.694,
+    "empty_distance_km": 38.093,
+    "loaded_distance_km": 35.601,
+    "energy_used": 13.265,
+    "vrptw_cost": 568.47,
+    "reward": 11.404,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        50.632578447256336,
+        14.404697841797695
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 5003,
+    "day": 5,
+    "day_name": "周六",
+    "accept_time": "02:28",
+    "start_time": "02:28",
+    "end_time": "04:22",
+    "window_start": "03:02",
+    "window_end": "05:07",
+    "task_type": "dangerous",
+    "task_type_code": 2,
+    "priority": 4,
+    "destination": 11,
+    "weight_kg": 70.1,
+    "truck_id": 3,
+    "truck_type": "dangerous",
+    "route": [
+      0,
+      11,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": true,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 73.694,
+    "empty_distance_km": 38.093,
+    "loaded_distance_km": 35.601,
+    "energy_used": 15.476,
+    "vrptw_cost": 568.47,
+    "reward": 21.072,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        50.632578447256336,
+        14.404697841797695
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 5000,
+    "day": 5,
+    "day_name": "周六",
+    "accept_time": "02:39",
+    "start_time": "02:39",
+    "end_time": "05:30",
+    "window_start": "03:12",
+    "window_end": "05:56",
+    "task_type": "normal",
+    "task_type_code": 0,
+    "priority": 2,
+    "destination": 4,
+    "weight_kg": 85.74,
+    "truck_id": 4,
+    "truck_type": "large_general",
+    "route": [
+      0,
+      4,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": true,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 107.436,
+    "empty_distance_km": 55.238,
+    "loaded_distance_km": 52.198,
+    "energy_used": 25.785,
+    "vrptw_cost": 737.18,
+    "reward": -0.706,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        11.450259307379838,
+        82.89549098101061
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 5001,
+    "day": 5,
+    "day_name": "周六",
+    "accept_time": "03:28",
+    "start_time": "03:28",
+    "end_time": "04:51",
+    "window_start": "04:05",
+    "window_end": "06:13",
+    "task_type": "normal",
+    "task_type_code": 0,
+    "priority": 2,
+    "destination": 10,
+    "weight_kg": 25.55,
+    "truck_id": 1,
+    "truck_type": "general",
+    "route": [
+      0,
+      10,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": true,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 56.911,
+    "empty_distance_km": 28.315,
+    "loaded_distance_km": 28.596,
+    "energy_used": 10.244,
+    "vrptw_cost": 484.555,
+    "reward": 17.446,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        25.82965399019472,
+        64.20388402541238
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 5010,
+    "day": 5,
+    "day_name": "周六",
+    "accept_time": "03:29",
+    "start_time": "03:29",
+    "end_time": "05:51",
+    "window_start": "04:04",
+    "window_end": "05:17",
+    "task_type": "normal",
+    "task_type_code": 0,
+    "priority": 2,
+    "destination": 4,
+    "weight_kg": 10.35,
+    "truck_id": 0,
+    "truck_type": "general",
+    "route": [
+      0,
+      4,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": false,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 107.436,
+    "empty_distance_km": 55.238,
+    "loaded_distance_km": 52.198,
+    "energy_used": 19.338,
+    "vrptw_cost": 537.18,
+    "reward": 4.26,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        11.450259307379838,
+        82.89549098101061
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 5002,
+    "day": 5,
+    "day_name": "周六",
+    "accept_time": "07:16",
+    "start_time": "07:16",
+    "end_time": "10:00",
+    "window_start": "07:36",
+    "window_end": "09:32",
+    "task_type": "cold_chain",
+    "task_type_code": 1,
+    "priority": 3,
+    "destination": 1,
+    "weight_kg": 87.7,
+    "truck_id": 2,
+    "truck_type": "cold_chain",
+    "route": [
+      0,
+      1,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 25,
+    "on_time": false,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 96.348,
+    "empty_distance_km": 46.576,
+    "loaded_distance_km": 49.772,
+    "energy_used": 19.27,
+    "vrptw_cost": 681.74,
+    "reward": 9.844,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        94.7201636072601,
+        59.229263041005495
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 5008,
+    "day": 5,
+    "day_name": "周六",
+    "accept_time": "07:43",
+    "start_time": "10:00",
+    "end_time": "11:54",
+    "window_start": "08:19",
+    "window_end": "09:26",
+    "task_type": "cold_chain",
+    "task_type_code": 1,
+    "priority": 3,
+    "destination": 5,
+    "weight_kg": 48.34,
+    "truck_id": 2,
+    "truck_type": "cold_chain",
+    "route": [
+      0,
+      5,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": false,
+    "timeout_minutes": 93,
+    "wait_minutes": 0,
+    "distance_km": 76.966,
+    "empty_distance_km": 39.046,
+    "loaded_distance_km": 37.92,
+    "energy_used": 15.393,
+    "vrptw_cost": 2244.83,
+    "reward": -203.824,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        38.50741091594521,
+        85.74195246539811
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 5011,
+    "day": 5,
+    "day_name": "周六",
+    "accept_time": "11:15",
+    "start_time": "11:15",
+    "end_time": "12:54",
+    "window_start": "12:03",
+    "window_end": "13:24",
+    "task_type": "normal",
+    "task_type_code": 0,
+    "priority": 2,
+    "destination": 2,
+    "weight_kg": 21.01,
+    "truck_id": 4,
+    "truck_type": "large_general",
+    "route": [
+      0,
+      2,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": true,
+    "timeout_minutes": 0,
+    "wait_minutes": 2,
+    "distance_km": 56.778,
+    "empty_distance_km": 28.521,
+    "loaded_distance_km": 28.257,
+    "energy_used": 13.627,
+    "vrptw_cost": 303.89,
+    "reward": 20.47,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        71.56325346614544,
+        34.75400593464707
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 5005,
+    "day": 5,
+    "day_name": "周六",
+    "accept_time": "16:53",
+    "start_time": "16:53",
+    "end_time": "18:45",
+    "window_start": "17:04",
+    "window_end": "19:00",
+    "task_type": "dangerous",
+    "task_type_code": 2,
+    "priority": 4,
+    "destination": 3,
+    "weight_kg": 83.31,
+    "truck_id": 3,
+    "truck_type": "dangerous",
+    "route": [
+      0,
+      3,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": true,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 71.634,
+    "empty_distance_km": 35.473,
+    "loaded_distance_km": 36.161,
+    "energy_used": 15.043,
+    "vrptw_cost": 358.17,
+    "reward": 26.391,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        29.954074522168074,
+        78.00428922236227
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 5004,
+    "day": 5,
+    "day_name": "周六",
+    "accept_time": "17:13",
+    "start_time": "17:13",
+    "end_time": "18:02",
+    "window_start": "17:47",
+    "window_end": "19:03",
+    "task_type": "cold_chain",
+    "task_type_code": 1,
+    "priority": 3,
+    "destination": 7,
+    "weight_kg": 80.15,
+    "truck_id": 2,
+    "truck_type": "cold_chain",
+    "route": [
+      0,
+      7,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 5,
+    "on_time": true,
+    "timeout_minutes": 0,
+    "wait_minutes": 13,
+    "distance_km": 20.669,
+    "empty_distance_km": 10.189,
+    "loaded_distance_km": 10.48,
+    "energy_used": 4.134,
+    "vrptw_cost": 233.345,
+    "reward": 35.637,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        41.77027980323009,
+        55.14186681777776
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 5009,
+    "day": 5,
+    "day_name": "周六",
+    "accept_time": "18:01",
+    "start_time": "18:02",
+    "end_time": "19:20",
+    "window_start": "18:43",
+    "window_end": "20:06",
+    "task_type": "cold_chain",
+    "task_type_code": 1,
+    "priority": 3,
+    "destination": 9,
+    "weight_kg": 44.57,
+    "truck_id": 2,
+    "truck_type": "cold_chain",
+    "route": [
+      0,
+      9,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 11,
+    "on_time": true,
+    "timeout_minutes": 0,
+    "wait_minutes": 6,
+    "distance_km": 39.565,
+    "empty_distance_km": 19.971,
+    "loaded_distance_km": 19.594,
+    "energy_used": 7.913,
+    "vrptw_cost": 257.825,
+    "reward": 30.668,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        33.10031271205308,
+        41.67118160752343
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 5006,
+    "day": 5,
+    "day_name": "周六",
+    "accept_time": "20:25",
+    "start_time": "20:25",
+    "end_time": "22:58",
+    "window_start": "21:06",
+    "window_end": "22:18",
+    "task_type": "cold_chain",
+    "task_type_code": 1,
+    "priority": 3,
+    "destination": 4,
+    "weight_kg": 50.77,
+    "truck_id": 2,
+    "truck_type": "cold_chain",
+    "route": [
+      0,
+      4,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": false,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 107.436,
+    "empty_distance_km": 55.238,
+    "loaded_distance_km": 52.198,
+    "energy_used": 21.487,
+    "vrptw_cost": 537.18,
+    "reward": 8.938,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        11.450259307379838,
+        82.89549098101061
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 6006,
+    "day": 6,
+    "day_name": "周日",
+    "accept_time": "03:23",
+    "start_time": "03:23",
+    "end_time": "05:56",
+    "window_start": "03:48",
+    "window_end": "05:40",
+    "task_type": "cold_chain",
+    "task_type_code": 1,
+    "priority": 3,
+    "destination": 4,
+    "weight_kg": 24.52,
+    "truck_id": 2,
+    "truck_type": "cold_chain",
+    "route": [
+      0,
+      4,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": false,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 107.436,
+    "empty_distance_km": 55.238,
+    "loaded_distance_km": 52.198,
+    "energy_used": 21.487,
+    "vrptw_cost": 737.18,
+    "reward": 4.938,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        11.450259307379838,
+        82.89549098101061
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 6000,
+    "day": 6,
+    "day_name": "周日",
+    "accept_time": "05:36",
+    "start_time": "05:36",
+    "end_time": "06:59",
+    "window_start": "06:17",
+    "window_end": "07:59",
+    "task_type": "normal",
+    "task_type_code": 0,
+    "priority": 2,
+    "destination": 2,
+    "weight_kg": 88.92,
+    "truck_id": 1,
+    "truck_type": "general",
+    "route": [
+      0,
+      2,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": true,
+    "timeout_minutes": 0,
+    "wait_minutes": 3,
+    "distance_km": 56.778,
+    "empty_distance_km": 28.521,
+    "loaded_distance_km": 28.257,
+    "energy_used": 10.22,
+    "vrptw_cost": 513.89,
+    "reward": 16.781,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        71.56325346614544,
+        34.75400593464707
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 6001,
+    "day": 6,
+    "day_name": "周日",
+    "accept_time": "05:56",
+    "start_time": "05:56",
+    "end_time": "08:18",
+    "window_start": "06:29",
+    "window_end": "08:47",
+    "task_type": "normal",
+    "task_type_code": 0,
+    "priority": 2,
+    "destination": 4,
+    "weight_kg": 63.71,
+    "truck_id": 0,
+    "truck_type": "general",
+    "route": [
+      0,
+      4,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": true,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 107.436,
+    "empty_distance_km": 55.238,
+    "loaded_distance_km": 52.198,
+    "energy_used": 19.338,
+    "vrptw_cost": 737.18,
+    "reward": 0.26,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        11.450259307379838,
+        82.89549098101061
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 6004,
+    "day": 6,
+    "day_name": "周日",
+    "accept_time": "06:29",
+    "start_time": "06:29",
+    "end_time": "08:32",
+    "window_start": "07:15",
+    "window_end": "09:38",
+    "task_type": "normal",
+    "task_type_code": 0,
+    "priority": 2,
+    "destination": 11,
+    "weight_kg": 13.92,
+    "truck_id": 4,
+    "truck_type": "large_general",
+    "route": [
+      0,
+      11,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": true,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 73.694,
+    "empty_distance_km": 38.093,
+    "loaded_distance_km": 35.601,
+    "energy_used": 17.687,
+    "vrptw_cost": 568.47,
+    "reward": 10.74,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        50.632578447256336,
+        14.404697841797695
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 6007,
+    "day": 6,
+    "day_name": "周日",
+    "accept_time": "06:41",
+    "start_time": "06:41",
+    "end_time": "09:20",
+    "window_start": "07:01",
+    "window_end": "09:09",
+    "task_type": "normal",
+    "task_type_code": 0,
+    "priority": 2,
+    "destination": 4,
+    "weight_kg": 25.73,
+    "truck_id": 3,
+    "truck_type": "dangerous",
+    "route": [
+      0,
+      4,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": false,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 107.436,
+    "empty_distance_km": 55.238,
+    "loaded_distance_km": 52.198,
+    "energy_used": 22.562,
+    "vrptw_cost": 737.18,
+    "reward": -0.223,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        11.450259307379838,
+        82.89549098101061
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 6008,
+    "day": 6,
+    "day_name": "周日",
+    "accept_time": "07:17",
+    "start_time": "07:17",
+    "end_time": "10:06",
+    "window_start": "07:29",
+    "window_end": "10:00",
+    "task_type": "normal",
+    "task_type_code": 0,
+    "priority": 2,
+    "destination": 4,
+    "weight_kg": 92.86,
+    "truck_id": 1,
+    "truck_type": "general",
+    "route": [
+      0,
+      4,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 27,
+    "on_time": false,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 107.436,
+    "empty_distance_km": 55.238,
+    "loaded_distance_km": 52.198,
+    "energy_used": 19.338,
+    "vrptw_cost": 537.18,
+    "reward": 4.26,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        11.450259307379838,
+        82.89549098101061
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 6002,
+    "day": 6,
+    "day_name": "周日",
+    "accept_time": "09:50",
+    "start_time": "09:50",
+    "end_time": "11:04",
+    "window_start": "10:12",
+    "window_end": "12:34",
+    "task_type": "normal",
+    "task_type_code": 0,
+    "priority": 2,
+    "destination": 9,
+    "weight_kg": 44.49,
+    "truck_id": 4,
+    "truck_type": "large_general",
+    "route": [
+      0,
+      9,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": true,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 39.565,
+    "empty_distance_km": 19.971,
+    "loaded_distance_km": 19.594,
+    "energy_used": 9.496,
+    "vrptw_cost": 197.825,
+    "reward": 26.631,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        33.10031271205308,
+        41.67118160752343
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 6009,
+    "day": 6,
+    "day_name": "周日",
+    "accept_time": "11:32",
+    "start_time": "11:32",
+    "end_time": "13:24",
+    "window_start": "11:53",
+    "window_end": "14:29",
+    "task_type": "dangerous",
+    "task_type_code": 2,
+    "priority": 4,
+    "destination": 3,
+    "weight_kg": 82.81,
+    "truck_id": 3,
+    "truck_type": "dangerous",
+    "route": [
+      0,
+      3,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": true,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 71.634,
+    "empty_distance_km": 35.473,
+    "loaded_distance_km": 36.161,
+    "energy_used": 15.043,
+    "vrptw_cost": 358.17,
+    "reward": 26.391,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        29.954074522168074,
+        78.00428922236227
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 6003,
+    "day": 6,
+    "day_name": "周日",
+    "accept_time": "13:59",
+    "start_time": "13:59",
+    "end_time": "16:16",
+    "window_start": "14:17",
+    "window_end": "15:32",
+    "task_type": "emergency",
+    "task_type_code": 3,
+    "priority": 5,
+    "destination": 12,
+    "weight_kg": 79.11,
+    "truck_id": 0,
+    "truck_type": "general",
+    "route": [
+      0,
+      12,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": false,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 103.464,
+    "empty_distance_km": 50.016,
+    "loaded_distance_km": 53.448,
+    "energy_used": 18.624,
+    "vrptw_cost": 517.32,
+    "reward": 21.854,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        88.30876945465918,
+        19.39127533465753
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 6010,
+    "day": 6,
+    "day_name": "周日",
+    "accept_time": "15:28",
+    "start_time": "15:28",
+    "end_time": "17:23",
+    "window_start": "15:44",
+    "window_end": "17:34",
+    "task_type": "normal",
+    "task_type_code": 0,
+    "priority": 2,
+    "destination": 6,
+    "weight_kg": 12.74,
+    "truck_id": 1,
+    "truck_type": "general",
+    "route": [
+      0,
+      6,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": true,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 84.48,
+    "empty_distance_km": 42.24,
+    "loaded_distance_km": 42.24,
+    "energy_used": 15.206,
+    "vrptw_cost": 422.4,
+    "reward": 12.375,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        24.309470530119597,
+        78.54009005153289
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 6005,
+    "day": 6,
+    "day_name": "周日",
+    "accept_time": "16:55",
+    "start_time": "16:55",
+    "end_time": "18:55",
+    "window_start": "17:38",
+    "window_end": "20:29",
+    "task_type": "normal",
+    "task_type_code": 0,
+    "priority": 2,
+    "destination": 8,
+    "weight_kg": 53.54,
+    "truck_id": 0,
+    "truck_type": "general",
+    "route": [
+      0,
+      8,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": true,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 89.077,
+    "empty_distance_km": 43.241,
+    "loaded_distance_km": 45.836,
+    "energy_used": 16.034,
+    "vrptw_cost": 445.385,
+    "reward": 11.391,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        28.90313373687884,
+        12.254427808370778
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  },
+  {
+    "task_id": 6011,
+    "day": 6,
+    "day_name": "周日",
+    "accept_time": "20:59",
+    "start_time": "20:59",
+    "end_time": "22:59",
+    "window_start": "21:12",
+    "window_end": "23:47",
+    "task_type": "normal",
+    "task_type_code": 0,
+    "priority": 2,
+    "destination": 3,
+    "weight_kg": 54.42,
+    "truck_id": 4,
+    "truck_type": "large_general",
+    "route": [
+      0,
+      3,
+      13
+    ],
+    "refuel_station": null,
+    "refuel_type": null,
+    "extreme_weather": false,
+    "weather_delay_minutes": 0,
+    "on_time": true,
+    "timeout_minutes": 0,
+    "wait_minutes": 0,
+    "distance_km": 71.634,
+    "empty_distance_km": 35.473,
+    "loaded_distance_km": 36.161,
+    "energy_used": 17.192,
+    "vrptw_cost": 358.17,
+    "reward": 16.069,
+    "route_points": [
+      [
+        50.0,
+        50.0
+      ],
+      [
+        29.954074522168074,
+        78.00428922236227
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ]
+  }
+]
